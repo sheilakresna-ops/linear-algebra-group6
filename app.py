@@ -337,7 +337,7 @@ menu = st.sidebar.radio(
 st.sidebar.markdown("---")
 st.sidebar.markdown("**President University**")
 st.sidebar.caption("Linear Algebra Final Project")
-st.sidebar.caption("Group 9")
+st.sidebar.caption("Group 6")
 
 if menu == "Home":
 
@@ -350,7 +350,7 @@ if menu == "Home":
     st.markdown(f"""
     <div class="hero">
         <div class="tag">
-            🎓 President University · Linear Algebra · Final Project · Group 9
+            🎓 President University · Linear Algebra · Final Project · Group 6
         </div>
         <h1>Linear Algebra Explorer</h1>
         <p>Development and Deployment of an Interactive Web Application</p>
@@ -463,7 +463,7 @@ st.markdown("""
     Built with Python · Streamlit · NumPy · Matplotlib · Pillow
     <br>GitHub · Streamlit Community Cloud
     <hr>
-    © 2026 Group 9 | President University
+    © 2026 Group 6 | President University
     <br>Linear Algebra Final Project
 </div>
 """, unsafe_allow_html=True)
